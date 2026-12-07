@@ -1,0 +1,16 @@
+﻿Image,Fastener,Feature_score,Reference_features,Test_features,Status,algorithm_status,validated_status,validation_method,validation_note
+BG_00_TestImage.png,top_left,1.0,279,279,PRESENT,PRESENT,PRESENT,Manual visual review of aligned comparison crops,Visually reviewed; fastener structure present
+BG_00_TestImage.png,top_right,0.0,311,5,MISSING,MISSING,MISSING,Manual visual review of aligned comparison crops,Fastener absent in aligned real-image crop; flat grey background
+BG_00_TestImage.png,center,1.0,293,293,PRESENT,PRESENT,PRESENT,Manual visual review of aligned comparison crops,Visually reviewed; fastener structure present
+BG_00_TestImage.png,bottom_left,1.0,182,182,PRESENT,PRESENT,PRESENT,Manual visual review of aligned comparison crops,Visually reviewed; fastener structure present
+BG_00_TestImage.png,bottom_right,1.0,232,232,PRESENT,PRESENT,PRESENT,Manual visual review of aligned comparison crops,Visually reviewed; fastener structure present
+BG_00_TestImage2.png,top_left,1.0,279,279,PRESENT,PRESENT,PRESENT,Manual visual review of aligned comparison crops,Visually reviewed; fastener structure present
+BG_00_TestImage2.png,top_right,0.7559,311,213,PRESENT,PRESENT,PRESENT,Manual visual review of aligned comparison crops,Fastener visually intact; pixel differences attributed to appearance changes
+BG_00_TestImage2.png,center,1.0,293,293,PRESENT,PRESENT,PRESENT,Manual visual review of aligned comparison crops,Visually reviewed; fastener structure present
+BG_00_TestImage2.png,bottom_left,1.0,182,182,PRESENT,PRESENT,PRESENT,Manual visual review of aligned comparison crops,Visually reviewed; fastener structure present
+BG_00_TestImage2.png,bottom_right,1.0,232,232,PRESENT,PRESENT,PRESENT,Manual visual review of aligned comparison crops,Visually reviewed; fastener structure present
+BG_00_TestImage3.png,top_left,0.2294,279,350,UNCERTAIN,UNCERTAIN,PRESENT,Manual visual review of aligned comparison crops,Fastener visually intact despite low feature-matching score
+BG_00_TestImage3.png,top_right,1.0,311,311,PRESENT,PRESENT,PRESENT,Manual visual review of aligned comparison crops,Visually reviewed; fastener structure present
+BG_00_TestImage3.png,center,1.0,293,293,PRESENT,PRESENT,PRESENT,Manual visual review of aligned comparison crops,Visually reviewed; fastener structure present
+BG_00_TestImage3.png,bottom_left,1.0,182,182,PRESENT,PRESENT,PRESENT,Manual visual review of aligned comparison crops,Visually reviewed; fastener structure present
+BG_00_TestImage3.png,bottom_right,1.0,232,232,PRESENT,PRESENT,PRESENT,Manual visual review of aligned comparison crops,Visually reviewed; fastener structure present
